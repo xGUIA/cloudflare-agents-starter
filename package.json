@@ -60,7 +60,7 @@
     "date-fns": "^4.1.0",
     "date-fns-tz": "^3.2.0",
     "flumix": "^1.0.0",
-    "hono": "^4.7.8",
+    "hono": "^4.13.24",
     "hono-agents": "^0.0.67",
     "lucide-react": "^0.508.0",
     "marked": "^15.0.11",
